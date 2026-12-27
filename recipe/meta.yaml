@@ -3,7 +3,7 @@
 
 package:
   name: r-mixedcca
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 24d458c480c0808a0f916e9e844fe7799455d2c6ed36de7b4c2672045ee287ec
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
